@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:24:47.229Z",
+  "generatedAt": "2026-12-07T19:46:57.391Z",
   "method": "Event: country has a live US ETF, was distressed two years earlier (inflation >= 20% or fiscal <= -5% GDP, the app's TURNAROUND thresholds), and its quant-only score improved by at least the stated threshold over those two years. Trade: buy end-April of the following year (after the WEO vintage covering the signal year is public), hold 12 months, measure dividend-adjusted return minus EEM.",
   "caveats": [
     "Survivorship bias, in the playbook's favor: the liquidated country ETFs (Egypt, Nigeria, Pakistan, frontier FM) have no retrievable price history, so the failed reform stories are missing from this sample.",
@@ -14,18 +14,18 @@
     "TUR (TUR, since 2008)",
     "GREK (GRC, since 2012)",
     "VNM (VNM, since 2009)",
-    "EWZ (BRA, since 2001)",
+    "EWZ (BRA, since 2002)",
     "THD (THA, since 2008)",
     "EIDO (IDN, since 2010)",
     "EPU (PER, since 2009)",
     "ECH (CHL, since 2007)",
     "EPOL (POL, since 2010)",
     "EZA (ZAF, since 2003)",
-    "EWW (MEX, since 2001)",
+    "EWW (MEX, since 2002)",
     "INDA (IND, since 2012)",
     "EPHE (PHL, since 2010)",
     "KSA (SAU, since 2015)",
-    "EWY (KOR, since 2001)",
+    "EWY (KOR, since 2002)",
     "COLO (COL, since 2009)"
   ],
   "sensitivity": [
